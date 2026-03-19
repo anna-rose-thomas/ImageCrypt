@@ -1,0 +1,3 @@
+Unit Testing is a level of software testing where individual units/ components of a software are tested. The purpose is to validate that each unit of the software performs as designed.
+Unit Testing is the first level of testing and is performed prior to Integration Testing.
+A unit is the smallest testable part of software. It usually has one or a few inputs and usually a single output.
